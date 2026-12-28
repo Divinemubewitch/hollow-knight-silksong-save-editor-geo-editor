@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://divinemubewitch.github.io/hollow-knight-silksong-save-editor-geo-editor/sitemap.xml
